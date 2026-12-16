@@ -1,0 +1,5 @@
+{
+  "name": "AI CLIs (Gemini + Codex)",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "postCreateCommand": "npm install -g @google/gemini-cli @openai/codex"
+}
